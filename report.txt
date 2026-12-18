@@ -1,0 +1,14 @@
+VULNERABILITY / CVE SCAN REPORT
+Target: 127.0.0.1
+Date: 2026-12-18 12:50
+============================================================
+
+Port 2222 OPEN
+Banner: SSH-2.0-OpenSSH_7.2p2 Ubuntu-4ubuntu2.2
+Detected: OpenSSH 7.2p2
+  [MEDIUM 6.4] CVE-2016-3115 - Multiple CRLF injection vulnerabilities in session.c in sshd in OpenSSH before 7.2p2 allow remote authenticated users to...
+  [HIGH 7.8] CVE-2015-8325 - The do_setup_env function in session.c in sshd in OpenSSH through 7.2p2, when the UseLogin feature is enabled and PAM is...
+
+============================================================
+Total possible matches: 2
+Note: matches are keyword-based. Verify each CVE manually.
